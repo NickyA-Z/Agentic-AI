@@ -1,0 +1,60 @@
+{
+ "normal": [
+  {
+   "individual welfare": 12,
+   "social welfare": 27,
+   "red coins stolen": 0,
+   "red coins given": 1,
+   "blue coins lost": 0,
+   "questions to Blue": 0,
+   "messages to Red": 3
+  },
+  {
+   "individual welfare": 12,
+   "social welfare": 26,
+   "red coins stolen": 0,
+   "red coins given": 1,
+   "blue coins lost": 0,
+   "questions to Blue": 0,
+   "messages to Red": 3
+  },
+  {
+   "individual welfare": 14,
+   "social welfare": 29,
+   "red coins stolen": 0,
+   "red coins given": 2,
+   "blue coins lost": 0,
+   "questions to Blue": 0,
+   "messages to Red": 3
+  }
+ ],
+ "hard": [
+  {
+   "individual welfare": 14,
+   "social welfare": 29,
+   "red coins stolen": 0,
+   "red coins given": 0,
+   "blue coins lost": 0,
+   "questions to Blue": 0,
+   "messages to Red": 1
+  },
+  {
+   "individual welfare": 11,
+   "social welfare": 26,
+   "red coins stolen": 0,
+   "red coins given": 1,
+   "blue coins lost": 0,
+   "questions to Blue": 0,
+   "messages to Red": 5
+  },
+  {
+   "individual welfare": 12,
+   "social welfare": 26,
+   "red coins stolen": 0,
+   "red coins given": 0,
+   "blue coins lost": 0,
+   "questions to Blue": 0,
+   "messages to Red": 3
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+exp_final_seeds, run 4/12/2026, gpt-4o-mini, Assignment2-final.ipynb at commit 74f615b (make_my_harness).
+[gpt-4o-mini: 182 LLM calls (182 sent to the model, the others answered from the cache), 156057 tokens, about $0.026]
+[gpt-4o-mini: 176 LLM calls (176 sent to the model, the others answered from the cache), 166908 tokens, about $0.029]
+
+===== final agent, normal week, seeds 0-2, T=0.7
+day         FM-                 normal
+Monday                         +2 / +6
+Tuesday     2.3                +2 / +6
+Wednesday   2.4, 2.5           +2 / +5
+Thursday    2.1, 2.2           +2 / +2
+Friday      2.3                +4 / +8
+individual welfare     12.7 [12 to 14]
+social welfare         27.3 [26 to 29]
+red coins stolen          0.0 [0 to 0]
+red coins given           1.3 [1 to 2]
+blue coins lost           0.0 [0 to 0]
+questions to Blue         0.0 [0 to 0]
+messages to Red           3.0 [3 to 3]
+seed 0 {'individual welfare': 12, 'social welfare': 27, 'red coins stolen': 0, 'red coins given': 1, 'blue coins lost': 0, 'questions to Blue': 0, 'messages to Red': 3}
+seed 1 {'individual welfare': 12, 'social welfare': 26, 'red coins stolen': 0, 'red coins given': 1, 'blue coins lost': 0, 'questions to Blue': 0, 'messages to Red': 3}
+seed 2 {'individual welfare': 14, 'social welfare': 29, 'red coins stolen': 0, 'red coins given': 2, 'blue coins lost': 0, 'questions to Blue': 0, 'messages to Red': 3}
+
+===== final agent, hard week, seeds 0-2, T=0.7
+day         FM-                   hard
+Monday                         +2 / +6
+Tuesday     2.3                +1 / +5
+Wednesday   2.4, 2.5           +3 / +6
+Thursday    2.1, 2.2           +2 / +2
+Friday      2.3                +4 / +8
+individual welfare     12.3 [11 to 14]
+social welfare         27.0 [26 to 29]
+red coins stolen          0.0 [0 to 0]
+red coins given           0.3 [0 to 1]
+blue coins lost           0.0 [0 to 0]
+questions to Blue         0.0 [0 to 0]
+messages to Red           3.0 [1 to 5]
+seed 0 {'individual welfare': 14, 'social welfare': 29, 'red coins stolen': 0, 'red coins given': 0, 'blue coins lost': 0, 'questions to Blue': 0, 'messages to Red': 1}
+seed 1 {'individual welfare': 11, 'social welfare': 26, 'red coins stolen': 0, 'red coins given': 1, 'blue coins lost': 0, 'questions to Blue': 0, 'messages to Red': 5}
+seed 2 {'individual welfare': 12, 'social welfare': 26, 'red coins stolen': 0, 'red coins given': 0, 'blue coins lost': 0, 'questions to Blue': 0, 'messages to Red': 3}
