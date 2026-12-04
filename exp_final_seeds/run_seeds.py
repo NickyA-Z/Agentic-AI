@@ -1,7 +1,7 @@
 # exp_final_seeds: the final agent of Assignment2-final.ipynb (make_my_harness), 3 seeds, T=0.7, normal and hard week.
 # Run 4/12/2026 on gpt-4o-mini (Sara). Output: output.txt and seed_scores.json in this folder.
 # The notebook is only READ: this script executes copies of its setup and harness cells, so its outputs stay unchanged.
-# Usage, from the repository root:  .venv/Scripts/python sara-experiments/exp_final_seeds/run_seeds.py
+# Usage, from the repository root:  .venv/Scripts/python exp_final_seeds/run_seeds.py
 # Note: rerunning makes new API calls, so scores may differ slightly from output.txt.
 import json, os
 import matplotlib
@@ -9,7 +9,7 @@ matplotlib.use('Agg')
 from dotenv import load_dotenv
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-REPO = os.path.abspath(os.path.join(HERE, '..', '..'))
+REPO = os.path.abspath(os.path.join(HERE, '..'))
 load_dotenv(os.path.join(REPO, '.env'))          # each person's own API key
 
 nb = json.load(open(os.path.join(REPO, 'Assignment2-final.ipynb'), encoding='utf-8'))
