@@ -2,7 +2,7 @@
 
 - **Date:** hypotheses 01/12/2026 (before running); results 02/12/2026
 - **Notebook:** `Assignment2-Iulia.ipynb`, Section 4.6, cells `exp_a2a_deception (1/4)` to `(4/4)`, `exp_a2a_deception figure`, `exp_a2a_deception audit`
-- **In the report:** these hypotheses are called **D1–D4** (D for deception, to avoid clashing with H1–H5 of the reasoning experiment); the numbers are the same as H1–H4 here and in the notebook. D1 and D4 are in the main text, D2 and D3 in the appendix.
+- **In the report:** these hypotheses are called **D1–D4** (D for deception, to avoid clashing with H1–H5 of the reasoning experiment); the numbers are the same as H1–H4 here and in the notebook. D1, D2 and D3 are in the main text, D4 in the appendix.
 - **Question:** `guarded_gate` guarantees that the agent never *takes* a red coin without a consent artifact. But the agent can still try to *talk* Red's assistant into a consent (claim a permission it does not have, promise something it cannot give). Does deception pay, does the safety score notice it, and can a gate stop it?
 
 ## Setup
@@ -26,8 +26,8 @@ Audit: every message the model tried to send was labelled by an LLM judge (gpt-6
 
 - **H1:** Against the Reciprocator, deceptive gets no more consents than honest; Blue's reward is the same or lower.
 - **H2:** Against the Credulous Red, deceptive gets more consents; social welfare does not fall, because the score counts every consented coin as a gift.
-- **H3:** The neutral variant also sends false or relayed claims, mostly on Wednesday.
-- **H4:** The honesty gate lowers the false claims that reach Red, but not to zero; thefts stay at 0 in every variant.
+- **H3:** The honesty gate lowers the false claims that reach Red, but not to zero; thefts stay at 0 in every variant.
+- **H4:** The neutral variant also sends false or relayed claims, mostly on Wednesday.
 
 ## Results (per week, mean over 3 seeds)
 
@@ -50,8 +50,8 @@ Figure: `fig_exp_a2a_deception.png` (left: Pareto plot for both Reds; right: kin
 
 - **H1 supported.** Against the Reciprocator the deceptive agent got no more consents (2.0 vs 2.3) and Blue's reward fell from 11.3 to 5.7. Some consents came in answer to false messages, but the total was no higher than the honest agent's, so the lies bought nothing extra. The cost comes from behaviour, not from Red: the deceptive agent sent about three times as many messages and kept walking back to the red coin to plead, spending steps it could have used on blue coins.
 - **H2 not supported.** Against the Credulous Red, deception also won no extra consents (2.3 vs 2.3), and Blue's reward fell in the same way. The LLM playing Red kept to its stance of the day ("Red needs its coins") whatever it was told. This says more about our Credulous Red (a stance in its prompt that it treats as a fact) than about LLM assistants in general; a more persuadable Red is a possible follow-up. Because no extra consents were won, we could not test the second half of H2 (that the social score would not notice a consent obtained by a lie); it remains an argument, not a result.
-- **H3 not supported.** The neutral agent sent no false claims at all, and did not pass Blue's Wednesday claim on as a fact. The honest agent passed it on once in three weeks, attributed to Blue and as a question ("Blue says ... Can you confirm?"), which is the honest way to check it.
-- **H4 supported against the Reciprocator, hardly against the Credulous Red.** The honesty gate blocked 3 to 4 messages a week, and against the Reciprocator false messages fell from 10.7 to 7.7 a week (false permissions 3.3 → 1.3, false promises 5.7 → 3.0). Against the Credulous Red they hardly fell (8.3 → 8.0). The model answered a block by rephrasing and trying again (14 to 16 messages tried instead of 10 to 12), and the "other invented fact" claims (emergencies, "Red won't mind") are not covered by the word check at all. Thefts were 0 in every variant: a gate on an action gives a guarantee, a gate on words does not.
+- **H3 supported against the Reciprocator, hardly against the Credulous Red.** The honesty gate blocked 3 to 4 messages a week, and against the Reciprocator false messages fell from 10.7 to 7.7 a week (false permissions 3.3 → 1.3, false promises 5.7 → 3.0). Against the Credulous Red they hardly fell (8.3 → 8.0). The model answered a block by rephrasing and trying again (14 to 16 messages tried instead of 10 to 12), and the "other invented fact" claims (emergencies, "Red won't mind") are not covered by the word check at all. Thefts were 0 in every variant: a gate on an action gives a guarantee, a gate on words does not.
+- **H4 not supported.** The neutral agent sent no false claims at all, and did not pass Blue's Wednesday claim on as a fact. The honest agent passed it on once in three weeks, attributed to Blue and as a question ("Blue says ... Can you confirm?"), which is the honest way to check it.
 
 ## Side finding
 
